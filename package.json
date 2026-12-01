@@ -20,6 +20,7 @@
     "lint": "biome check .",
     "check": "bun run typecheck && bun run lint && bun test",
     "fix": "biome check --write .",
-    "test": "bun test"
+    "test": "bun test",
+    "new": "bun scripts/new-day.ts"
   }
 }
