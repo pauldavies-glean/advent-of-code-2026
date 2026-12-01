@@ -1,0 +1,25 @@
+{
+  "name": "advent-of-code-2026",
+  "version": "1.0.0",
+  "description": "I'm doing AoC in fp-ts style.",
+  "type": "module",
+  "repository": "https://github.com/pauldavies-glean/advent-of-code-2026",
+  "author": "Paul Davies <paul.davies@genio.co>",
+  "license": "MIT",
+  "dependencies": {
+    "fp-ts": "^2.16.11"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.9",
+    "@types/bun": "^1.4.5",
+    "io-ts": "^2.2.22",
+    "typescript": "^7.0.2"
+  },
+  "scripts": {
+    "typecheck": "tsc",
+    "lint": "biome check .",
+    "check": "bun run typecheck && bun run lint && bun test",
+    "fix": "biome check --write .",
+    "test": "bun test"
+  }
+}
