@@ -14,14 +14,13 @@ const YEAR = 2026;
 const LAST_DAY = 12;
 const PUZZLE_UTC_OFFSET_MS = -5 * 60 * 60 * 1000;
 
-const template = `import { runDay } from "../common.ts";
+const template = `import { flow } from "fp-ts/function";
+import { trim } from "fp-ts/string";
+import { runDay } from "../common.ts";
 import realInput from "./real.input" with { type: "text" };
 import testInput from "./test.input" with { type: "text" };
 
-export const solver =
-  (_part2: boolean) =>
-  (_input: string): unknown =>
-    undefined;
+export const solver = (_part2: boolean) => flow(trim);
 
 if (import.meta.main) runDay(testInput, realInput, solver);
 `;
