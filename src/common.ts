@@ -35,3 +35,8 @@ export const applyUnless =
   <A>(f: Endomorphism<A>) =>
   (b: boolean) =>
     b ? identity : f;
+
+export const applyWhen =
+  <A>(f: Endomorphism<A>) =>
+  (b: boolean) =>
+    b ? f : identity;
